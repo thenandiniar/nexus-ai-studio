@@ -1,0 +1,10 @@
+name: Feature request
+description: Suggest a workflow improvement
+body:
+  - type: textarea
+    id: details
+    attributes:
+      label: Goal and expected outcome
+      description: Only include synthetic examples. Never attach private data or tokens.
+    validations:
+      required: true

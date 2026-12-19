@@ -1,0 +1,5 @@
+# YouTube • preparation only
+For this build export video-level data from YouTube Studio Analytics or enter a video manually. Use the date the figures were measured. A report covering a custom range is not lifetime data. Do not infer Shorts from duration.
+
+For the future connector, select a Google Cloud project without billing. Enable YouTube Data API v3 and YouTube Analytics API in APIs & Services. In Google Auth Platform configure branding, audience and test users. Under Clients choose Desktop app. Keep the downloaded configuration private outside NEXUS. No credential entry or OAuth callback exists yet. Do not paste secrets into imports. Planned scopes are youtube.readonly and yt-analytics.readonly. Testing consent can require renewed authorization after seven days. Channel selection, ownership confirmation and sync are pending.
+[Desktop flow](https://developers.google.com/identity/protocols/oauth2/native-app) · [Channel reports](https://developers.google.com/youtube/analytics/channel_reports)

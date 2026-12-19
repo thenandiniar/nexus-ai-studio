@@ -1,0 +1,2 @@
+# Offline operation
+After setup disconnect Wi-Fi and Ethernet, open start.bat, create a note, restart and reopen it. Static assets, storage, exports and backups run locally. Health probes only the loopback Ollama model list. Offline mode is an application preference, not a system firewall. Cloud permission is reserved for later releases. No paid execution, model generation or external posting exists in this release.

@@ -1,0 +1,2 @@
+# Local assistant
+Open AI Assistant in Windows. With no model selected, save and organize prompts manually. Select an already installed qwen2.5:1.5b for a local request to Ollama on loopback. Other choices are disabled. No downloads, credentials or remote providers. The app checks available RAM, uses a single generation slot, limits context to 2048 tokens and requests unload afterward. Stop cancels the request. Server-side model unload timing depends on Ollama. Conversations appear in Notes, exports and SQLite backups. Check all answers before use.

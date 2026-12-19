@@ -1,0 +1,10 @@
+name: Bug report
+description: Describe reproducible behavior
+body:
+  - type: textarea
+    id: details
+    attributes:
+      label: Edition, steps, expected and actual result
+      description: Only include synthetic examples. Never attach private data or tokens.
+    validations:
+      required: true

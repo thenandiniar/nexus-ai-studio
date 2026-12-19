@@ -1,0 +1,2 @@
+# Social data
+Only import files you control. The server receives the file over loopback. Mapped observations reside in the local SQLite database and its snapshots. Mapping preferences retain column names in browser local storage. Clear site data to remove them. Use aliases and avoid sensitive headers. Never upload credential JSON. No provider tokens are needed or stored. Undo affects the active database only. Protect your private folder and independent copies. No authentication against other local users or processes.

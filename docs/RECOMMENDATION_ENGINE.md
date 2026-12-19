@@ -1,0 +1,2 @@
+# Recommendations
+Choose one platform, account, known video format and first-period cohort. Organic observed views from three or more distinct videos per pillar qualify. Use a median to limit outlier influence. The newest observed row for each video within that pillar is used. Labels are low below eleven and moderate otherwise. These are heuristics. Expand the evidence and inspect the videos. Empty slots offer clearly labeled niche experiments. Draft in Content Studio opens an editable script outline. No model or statistically calibrated prediction is involved.
