@@ -2,6 +2,8 @@
 
 # NEXUS AI Automation Studio
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Open_NEXUS-e50914?style=for-the-badge)](https://thenandiniar.github.io/nexus-ai-studio/) **[Open the interactive demo](https://thenandiniar.github.io/nexus-ai-studio/)**
+
 **Plan a tutorial, build its thumbnail and compare the results in a private creator workspace.** Start with a research note, turn it into a script, schedule the draft, then compare video performance using your own exports. Core editing runs without an AI account.
 
 [Quick start](#quick-start) · [User guide](docs/USER_GUIDE.md) · [Feature matrix](docs/FEATURE_MATRIX.md) · [Web demo](#web-demo) · [Report a bug](../../issues/new?template=bug_report.yml) · [Request a feature](../../issues/new?template=feature_request.yml)
@@ -100,6 +102,6 @@ flowchart LR
 
 Maintainer · [@thenandiniar](https://github.com/thenandiniar) · [Contributing](CONTRIBUTING.md) · [Changelog](CHANGELOG.md) · [Dependency credits and licenses](docs/DEPENDENCIES.md)
 
-No project-wide license has been granted. Third-party packages retain their respective licenses. The mechanical spider and web are generated procedurally.
+Licensed under the [MIT License](LICENSE). Third-party packages retain their respective licenses. The mechanical spider and web are generated procedurally.
 
 If this workflow helps you create, consider starring the repository.
